@@ -1,0 +1,12 @@
+# ---- copyrighted game data (NOT redistributable) ----
+*.dsk
+gsplus/ROM
+wings-of-fury-save.zip
+
+# ---- logs / runtime scratch ----
+*.log
+*.err
+
+# ---- git ----
+.git/
+node_modules/
